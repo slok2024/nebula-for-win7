@@ -1,6 +1,5 @@
-nebula for win7
+<img width="1920" height="1037" alt="image" src="https://github.com/user-attachments/assets/bb3945bb-192b-4931-afbe-a60f0d51bdb1" />
 
-<img width="822" height="714" alt="image" src="https://github.com/user-attachments/assets/59ff937e-1c96-470f-9cb4-943ccff07f42" />
 
 
 这个项目是一个专为 Nebula (星云) 组网工具打造的图形化管理助手。
